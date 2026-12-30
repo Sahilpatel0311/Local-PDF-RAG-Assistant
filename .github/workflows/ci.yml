@@ -28,3 +28,8 @@ jobs:
 
       - name: Check Python version
         run: python --version
+
+      - name: Intentional CI Failure Test
+        run: |
+          echo "Testing GitHub Actions failure..."
+          exit 1
